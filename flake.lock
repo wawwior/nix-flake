@@ -59,11 +59,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795640172,
-        "narHash": "sha256-PGx5y0+zuyJPblR9JBccgeFnEm5D6t0Hr5vaEvorj94=",
+        "lastModified": 1795965043,
+        "narHash": "sha256-fViKC+61hQ6Qtnk7/vK+J86rQexeLurkJz0K6xbJpYw=",
         "owner": "wawwior",
         "repo": "dendritic",
-        "rev": "948e38b9595f2e186caa1abc877e4ab42b68ad83",
+        "rev": "387856a8e78e824ad0f844b8edcf732bf03c017b",
         "type": "github"
       },
       "original": {

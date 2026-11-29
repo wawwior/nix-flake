@@ -8,6 +8,7 @@
     compat.provides = [
       {
         target = self.aspects.preservation;
+        anywhere = true;
         aspect = {
           home = {
             preservation.preserveAt."/persist" = {

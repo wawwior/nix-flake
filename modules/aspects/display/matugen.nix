@@ -67,12 +67,6 @@
         home = {
           imports = [ inputs.matugen.nixosModules.default ];
         };
-
-        # hacky solution to cross-tree compat resolution
-        cross-tree.to-users = [
-          (self.aspects.matugen-user)
-        ];
       };
-    matugen-user = { };
   };
 }

@@ -8,6 +8,7 @@
     compat.provides = [
       {
         target = self.aspects.preservation;
+        anywhere = true;
         aspect = {
           home = {
             preservation.preserveAt."/persist" = {
@@ -19,7 +20,8 @@
         };
       }
       {
-        target = self.aspects.matugen-user;
+        target = self.aspects.matugen;
+        anywhere = true;
         aspect = {
           nixos = {
             programs.matugen.templates.vesktop = {
