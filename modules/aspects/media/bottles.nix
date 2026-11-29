@@ -1,4 +1,4 @@
-{
+{ self, ... }: {
   flake.aspects.bottles = {
     home = { pkgs, ... }: {
       home.packages = with pkgs; [
@@ -7,5 +7,20 @@
         })
       ];
     };
+    compat.provides = [
+      {
+        target = self.aspects.preservation;
+        anywhere = true;
+        aspect = {
+          home = {
+            preservation.preserveAt."/persist" = {
+              directories = [
+                ".local/share/bottles"
+              ];
+            };
+          };
+        };
+      }
+    ];
   };
 }
