@@ -22,8 +22,8 @@
           installPhase = ''
             runHook preInstall
 
-            mkdir -p $out/share/PrismLauncher/iconthemes/${path}
-            cp -r themes/${path}/* $out/share/PrismLauncher/iconthemes/${path}
+            mkdir -p $out/share/PrismLauncher/iconthemes/${lib.escapeShellArg path}
+            cp -r icons/${lib.escapeShellArg path}/* $out/share/PrismLauncher/iconthemes/${lib.escapeShellArg path}
 
             runHook postIntall
           '';
