@@ -100,6 +100,7 @@
                     enabled = true;
                     id = "music";
                     mediaSize = 2;
+                    mediaShowLyrics = false;
                   }
                 ];
                 name = "Main Bar";
